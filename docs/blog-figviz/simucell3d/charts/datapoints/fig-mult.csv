@@ -1,0 +1,10 @@
+key,row,multiplier,label_on_chart,v2.1.0_value,other_value,other_build_words,source
+far_patched,how far,1.619691950264596,1.6 times,150586,92972,"patched v1.0: 93,000 cells",perf.json runs.records[57].peak_cells / runs.records[11].peak_cells
+far_tagged,how far,1176.453125,"about 1,000 times",150586,128,"v1.0: 128 cells, same time step","perf.json runs.records[57].peak_cells / runs.records[3].peak_cells (same time step, 16 threads)"
+hours_growth,"how fast, the growth run",1.915183,1.9 times,12.409028,23.765555,patched v1.0: 24 hours,"perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.b1_over_b7, .h_b7_mean, .h_b1_mean (16 threads, two runs of each build; over all 8 matched run pairs at 2.5e-8 s the ratio is 1.886708, speed.json speed_ratio.pooled.dt25_only.gm_milestones)"
+hours_vesicle,"how fast, a small tissue",2.9011218779148096,2.9 times,5.360555555555556,15.551625,patched v1.0: 15½ hours,"mean GNU time hours of the finished 16-thread vesicle runs at epsilon 1.5, 2 and 3: outcomes.json all_runs.runs[].timev_h (9 runs of v2.1.0, 8 of patched v1.0); checked with speed.json cost.blocks[b16|eps_matched|B7].value and cost.hours_ratio_usable_only.b16"
+busy,cores kept busy,1.67237687366167,1.7 times,78.1,46.7,patched v1.0: 47%,"perf.json threads.cpu_b16[65].cpu_util_pct_of_threads / threads.cpu_b16[67].cpu_util_pct_of_threads (GNU time CPU share, 8 threads, three-hour growth runs)"
+memory,memory,1.720906,1.7 times,8.03,13.815,patched v1.0: 14 GiB,"perf.json memory.matched_b1_vs_b7_b16.records[cells=60000].b1_over_b7, mean of .rss_b7, mean of .rss_b1"
+cases_patched,cases finished,2.125,2.1 times,17,8,patched v1.0: 8,outcomes.json completion.nov8.totals_common20.B7.completed / .B1.completed
+cases_tagged,cases finished,2.8333333333333335,2.8 times,17,6,v1.0: 6,outcomes.json completion.nov8.totals_common20.B7.completed / .B0.completed
+tests,tests,2.6984126984126986,2.7 times,340,126,v1.0: 126,outcomes.json effort.tests[2].ctest_registered / effort.tests[0].ctest_registered

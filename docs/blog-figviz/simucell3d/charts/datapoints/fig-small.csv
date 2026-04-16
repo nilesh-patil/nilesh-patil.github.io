@@ -1,0 +1,37 @@
+tissue,row_label,build,name,run,case,outcome,final_cells_in_data,hours_gnu_time,ratio,note,source
+multilayer,multilayer vesicle,B1,patched v1.0,s16-at3-multi-b1,T3_multilayer,clean,434,0.424,,drawn,outcomes.json all_runs.runs[383].timev_h
+multilayer,multilayer vesicle,B1,patched v1.0,mean of the 1 finished runs,,,,0.424,,the time printed beside the dots,mean of the drawn rows above
+multilayer,multilayer vesicle,B7,v2.1.0,s16-at3-multi-b7,T3_multilayer,clean,434,0.138,,drawn,outcomes.json all_runs.runs[389].timev_h
+multilayer,multilayer vesicle,B7,v2.1.0,mean of the 1 finished runs,,,,0.138,,the time printed beside the dots,mean of the drawn rows above
+multilayer,multilayer vesicle,B1/B7,,ratio of the two means,,,,,3.072463768115942,the multiplier on the bar,the two means above
+monolayer,monolayer vesicle,B1,patched v1.0,s16-at3-mono-b1,T3_monolayer,clean,434,0.455,,drawn,outcomes.json all_runs.runs[367].timev_h
+monolayer,monolayer vesicle,B1,patched v1.0,mean of the 1 finished runs,,,,0.455,,the time printed beside the dots,mean of the drawn rows above
+monolayer,monolayer vesicle,B7,v2.1.0,s16-at3-mono-b7,T3_monolayer,clean,434,0.134,,drawn,outcomes.json all_runs.runs[373].timev_h
+monolayer,monolayer vesicle,B7,v2.1.0,mean of the 1 finished runs,,,,0.134,,the time printed beside the dots,mean of the drawn rows above
+monolayer,monolayer vesicle,B1/B7,,ratio of the two means,,,,,3.3955223880597014,the multiplier on the bar,the two means above
+tube,tube of 192 cells,B1,patched v1.0,s16-at4-tube-b1,T4_tube,clean,192,5.623,,drawn,outcomes.json all_runs.runs[391].timev_h
+tube,tube of 192 cells,B1,patched v1.0,mean of the 1 finished runs,,,,5.623,,the time printed beside the dots,mean of the drawn rows above
+tube,tube of 192 cells,B7,v2.1.0,s16-at4-tube-b7,T4_tube,clean,192,2.609,,drawn,outcomes.json all_runs.runs[397].timev_h
+tube,tube of 192 cells,B7,v2.1.0,mean of the 1 finished runs,,,,2.609,,the time printed beside the dots,mean of the drawn rows above
+tube,tube of 192 cells,B1/B7,,ratio of the two means,,,,,2.1552318896128786,the multiplier on the bar,the two means above
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps1.5-b1,T2_eps1.5,clean,434,15.615,,drawn,outcomes.json all_runs.runs[311].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps1.5-b1-r2,T2_eps1.5,clean,434,15.561,,drawn,outcomes.json all_runs.runs[312].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps1.5-b1-r3,T2_eps1.5,clean,434,15.808,,drawn,outcomes.json all_runs.runs[313].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps2.0-b1,T2_eps2.0,clean,434,14.91,,drawn,outcomes.json all_runs.runs[323].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps2.0-b1-r2,T2_eps2.0,clean,434,15.117,,drawn,outcomes.json all_runs.runs[324].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps2.0-b1-r3,T2_eps2.0,clean,434,15.068,,drawn,outcomes.json all_runs.runs[325].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps3.0-b1,T2_eps3.0,clean,434,16.344,,drawn,outcomes.json all_runs.runs[335].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps3.0-b1-r2,T2_eps3.0,clean,434,15.99,,drawn,outcomes.json all_runs.runs[336].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,s16-at2-eps3.0-b1-r3,T2_eps3.0,abort,434,1.241,,not drawn: the run stopped with an error,outcomes.json all_runs.runs[337].timev_h
+vesicle,vesicle of 432 cells,B1,patched v1.0,mean of the 8 finished runs,,,,15.551625,,the time printed beside the dots,mean of the drawn rows above
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps1.5-b7,T2_eps1.5,clean,434,5.192,,drawn,outcomes.json all_runs.runs[319].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps1.5-b7-r2,T2_eps1.5,clean,434,5.149,,drawn,outcomes.json all_runs.runs[320].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps1.5-b7-r3,T2_eps1.5,clean,434,5.27,,drawn,outcomes.json all_runs.runs[321].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps2.0-b7,T2_eps2.0,clean,434,5.52,,drawn,outcomes.json all_runs.runs[331].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps2.0-b7-r2,T2_eps2.0,clean,434,5.315,,drawn,outcomes.json all_runs.runs[332].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps2.0-b7-r3,T2_eps2.0,clean,434,5.22,,drawn,outcomes.json all_runs.runs[333].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps3.0-b7,T2_eps3.0,clean,434,5.549,,drawn,outcomes.json all_runs.runs[343].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps3.0-b7-r2,T2_eps3.0,clean,434,5.508,,drawn,outcomes.json all_runs.runs[344].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,s16-at2-eps3.0-b7-r3,T2_eps3.0,clean,434,5.522,,drawn,outcomes.json all_runs.runs[345].timev_h
+vesicle,vesicle of 432 cells,B7,v2.1.0,mean of the 9 finished runs,,,,5.360555555555556,,the time printed beside the dots,mean of the drawn rows above
+vesicle,vesicle of 432 cells,B1/B7,,ratio of the two means,,,,,2.9011218779148096,the multiplier on the bar,the two means above; equals speed.json cost.hours_ratio_usable_only.b16

@@ -1,0 +1,20 @@
+role,threads,run,build,name,wall_h,gnu_time_cpu_pct,share_of_machine_pct,ratio,output_path_state,source
+drawn,8,nov:at1-dt25-b1,B1,patched v1.0,3.0,373.0,46.7,,fast,perf.json threads.cpu_b16[67].cpu_util_pct_of_threads
+drawn,8,nov:at1-dt25-b7,B7,v2.1.0,3.0,624.0,78.1,,fast,perf.json threads.cpu_b16[65].cpu_util_pct_of_threads
+ratio on the chart,8,nov:at1-dt25-b7 / nov:at1-dt25-b1,B7/B1,,,,,1.67237687366167,,the two rows above
+drawn,16,s16-at1-dt25-b1,B1,patched v1.0,3.0,641.0,40.1,,slow,perf.json threads.cpu_b16[15].cpu_util_pct_of_threads
+drawn,16,s16-at1-dt25-b7,B7,v2.1.0,3.0,1235.0,77.2,,slow,perf.json threads.cpu_b16[34].cpu_util_pct_of_threads
+ratio on the chart,16,s16-at1-dt25-b7 / s16-at1-dt25-b1,B7/B1,,,,,1.9251870324189526,,the two rows above
+"not drawn: long run, the two builds ran for different lengths of time",16,s16-at1-dt25-b1-full-r2,B1,patched v1.0,41.68,675.0,42.2,,slow,perf.json threads.cpu_b16[16].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",16,s16-at1-dt25-b1-full-r3,B1,patched v1.0,32.68,672.0,42.0,,slow,perf.json threads.cpu_b16[17].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",16,s16-at1-dt25-b7-full-r2,B7,v2.1.0,42.58,1286.0,80.4,,slow,perf.json threads.cpu_b16[35].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",16,s16-at1-dt25-b7-full-r3,B7,v2.1.0,42.26,1282.0,80.1,,slow,perf.json threads.cpu_b16[36].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",16,p16-dt25-b1,B1,patched v1.0,11.84,616.0,38.5,,fast,perf.json threads.cpu_b16[42].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",16,p16-dt25-b7,B7,v2.1.0,31.66,1139.0,71.2,,fast,perf.json threads.cpu_b16[44].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,c8-dt25-b7,B7,v2.1.0,43.21,649.0,81.2,,fast,perf.json threads.cpu_b16[46].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b7-full,B7,v2.1.0,48.0,666.0,83.3,,slow,perf.json threads.cpu_b16[73].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b1-full,B1,patched v1.0,8.83,396.0,49.6,,slow,perf.json threads.cpu_b16[74].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b1-full-r2,B1,patched v1.0,7.44,391.0,48.9,,slow,perf.json threads.cpu_b16[80].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b1-full-r3,B1,patched v1.0,16.86,398.0,49.9,,slow,perf.json threads.cpu_b16[81].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b7-full-r2,B7,v2.1.0,48.0,666.0,83.3,,slow,perf.json threads.cpu_b16[82].cpu_util_pct_of_threads
+"not drawn: long run, the two builds ran for different lengths of time",8,nov:at1-dt25-b7-full-r3,B7,v2.1.0,48.0,667.0,83.4,,slow,perf.json threads.cpu_b16[83].cpu_util_pct_of_threads

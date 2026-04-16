@@ -1,0 +1,38 @@
+role,build,name,run,path_length,cells,value,what,source
+run,B4,development build,at1-dt50-b4,24,8500,137.2,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[0]
+run,B4,development build,at1-dt12-b4,24,8541,138.1,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[1]
+run,B6,development build,at1-dt50-b6,24,8611,139.1,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[2]
+run,B7,v2.1.0,at1-dt12-b7,24,8468,139.6,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[3]
+run,B7,v2.1.0,c8-dt25-b7,25,8567,139.7,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[4]
+run,B7,v2.1.0,at1-dt50-b7,24,8642,139.8,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[5]
+run,B7,v2.1.0,at1-dt25-b7,24,8558,139.8,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[6]
+run,B4,development build,at1-dt25-b4,24,8462,141.5,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[7]
+run,B3,development build,at1-dt12-b3,24,8498,141.9,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[8]
+run,B5,development build,at1-dt12-b5,24,8518,142.6,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[9]
+run,B6,development build,at1-dt25-b6,24,8483,143.3,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[10]
+run,B3,development build,at1-dt25-b3,24,8472,144.3,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[11]
+run,B5,development build,at1-dt50-b5,24,8698,144.7,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[12]
+run,B5,development build,at1-dt25-b5,24,8459,144.7,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[13]
+run,B3,development build,at1-dt50-b3,24,8366,146.1,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[14]
+run,B6,development build,at1-dt12-b6,24,8369,146.1,"contact ms per 1,000 cells, 8 threads, fast",perf.json two_state.contact[15]
+run,B3,development build,at1-dt25-b3-60k-r3,31,8371,163.1,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[16]
+run,B7,v2.1.0,at1-dt25-b7-full,29,8576,164.8,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[17]
+run,B4,development build,at1-dt25-b4-full,29,8572,165.1,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[18]
+run,B7,v2.1.0,at1-dt25-b7-full-r2,32,8563,165.2,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[19]
+run,B5,development build,at1-dt25-b5-60k-r3,31,8458,165.3,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[20]
+run,B5,development build,at1-dt25-b5-full,29,8434,165.5,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[21]
+run,B6,development build,at1-dt25-b6-60k-r3,31,8562,166.4,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[22]
+run,B6,development build,at1-dt25-b6-60k-r2,31,8573,166.5,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[23]
+run,B6,development build,at1-dt25-b6-full,29,8567,167.5,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[24]
+run,B5,development build,at1-dt25-b5-60k-r2,31,8555,167.5,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[25]
+run,B7,v2.1.0,at1-dt25-b7-full-r3,32,8507,168.6,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[26]
+run,B3,development build,at1-dt25-b3-60k-r2,31,8488,168.9,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[27]
+run,B4,development build,at1-dt25-b4-60k-r2,31,8530,169.2,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[28]
+run,B4,development build,at1-dt25-b4-60k-r3,31,8469,169.2,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[29]
+run,B3,development build,at1-dt25-b3-full,29,8588,170.3,"contact ms per 1,000 cells, 8 threads, slow",perf.json two_state.contact[30]
+median tick,,,"16 runs, path of 24 or 25 characters",,,141.7,median of the rows above with path_length 24 or 25,computed from perf.json two_state.contact
+median tick,,,"15 runs, path of 29 to 32 characters",,,166.5,median of the rows above with path_length 29 to 32,computed from perf.json two_state.contact
+ratio on the chart,,,"long path over short path, ratio of the medians",,,1.175,medians here 141.7 and 166.5,perf.json two_state.separator[0].ratio_slow_over_fast_medians
+"dotted line, not a measurement here",,,the switch between 27 and 28 characters,27.5,,,"from the report's separate test of ten runs, whose runs are not in the four json files; no run plotted here has a path of 26, 27 or 28 characters","perf.json two_state._src (fast <= 27 chars, slow >= 28)"
+not drawn,B7,v2.1.0,s16-at1-dt25-b7-full-r2 over p16-dt25-b7,,125000,1.176277,"hours to 125,000 cells, long path over short path, 16 threads",perf.json two_state.whole_run_slow_over_fast.pairs[0].ratio.125k
+not drawn,B7,v2.1.0,s16-at1-dt25-b7-full-r3 over p16-dt25-b7,,125000,1.178692,"hours to 125,000 cells, long path over short path, 16 threads",perf.json two_state.whole_run_slow_over_fast.pairs[1].ratio.125k

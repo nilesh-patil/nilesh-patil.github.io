@@ -1,0 +1,34 @@
+cells,build,name,run,hours_to_reach,ratio,source
+1000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,0.054722,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.1k.h_b7[0]
+1000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,0.056111,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.1k.h_b7[1]
+1000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,0.091111,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.1k.h_b1[0]
+1000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,0.091667,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.1k.h_b1[1]
+1000,B1/B7,ratio of the two means,,,1.64913,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.1k.b1_over_b7
+5000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,0.44,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.5k.h_b7[0]
+5000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,0.436389,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.5k.h_b7[1]
+5000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,0.858056,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.5k.h_b1[0]
+5000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,0.875833,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.5k.h_b1[1]
+5000,B1/B7,ratio of the two means,,,1.978447,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.5k.b1_over_b7
+10000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,1.100278,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.10k.h_b7[0]
+10000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,1.092222,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.10k.h_b7[1]
+10000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,2.189444,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.10k.h_b1[0]
+10000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,2.229167,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.10k.h_b1[1]
+10000,B1/B7,ratio of the two means,,,2.01533,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.10k.b1_over_b7
+30000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,4.759722,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.30k.h_b7[0]
+30000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,4.682778,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.30k.h_b7[1]
+30000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,9.120556,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.30k.h_b1[0]
+30000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,9.376944,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.30k.h_b1[1]
+30000,B1/B7,ratio of the two means,,,1.958962,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.30k.b1_over_b7
+60000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,12.421667,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.h_b7[0]
+60000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,12.396389,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.h_b7[1]
+60000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,23.371667,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.h_b1[0]
+60000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,24.159444,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.h_b1[1]
+60000,B1/B7,ratio of the two means,,,1.915183,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.60k.b1_over_b7
+100000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,23.992222,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.100k.h_b7[0]
+100000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,24.578889,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.100k.h_b7[1]
+100000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.100k.h_b1[0]
+100000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.100k.h_b1[1]
+150000,B7,v2.1.0,s16-at1-dt25-b7-full-r2,42.456111,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.150k.h_b7[0]
+150000,B7,v2.1.0,s16-at1-dt25-b7-full-r3,42.144722,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.150k.h_b7[1]
+150000,B1,patched v1.0,s16-at1-dt25-b1-full-r2,,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.150k.h_b1[0]
+150000,B1,patched v1.0,s16-at1-dt25-b1-full-r3,,,perf.json headline.b7_vs_b1.groups.b16_16_dt25_slow_full.milestones.150k.h_b1[1]

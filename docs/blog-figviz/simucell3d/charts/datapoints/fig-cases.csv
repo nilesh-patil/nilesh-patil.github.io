@@ -1,0 +1,64 @@
+order,group,case_label,case_key,build,name,outcome,finished,runs,runs_clean,source
+0,growth run,"time step 1e-7 s, as shipped",T1|T1_dt1e-07|dt=1e-07|arm=a,B0,v1.0,abort,no,smoke-b0:abort;at1-dt100-b0:abort,0/2,outcomes.json completion.nov8.cases[1].B0
+0,growth run,"time step 1e-7 s, as shipped",T1|T1_dt1e-07|dt=1e-07|arm=a,B1,patched v1.0,abort,no,smoke-b1:abort;at1-dt100-b1:abort,0/2,outcomes.json completion.nov8.cases[1].B1
+0,growth run,"time step 1e-7 s, as shipped",T1|T1_dt1e-07|dt=1e-07|arm=a,B7,v2.1.0,degraded-removals,no,smoke-b7:degraded-removals;at1-dt100-b7:degraded-removals;smoke-b7r:clean-at-cap;at1-dt100-b7-full:degraded-removals,1/4,outcomes.json completion.nov8.cases[1].B7
+1,growth run,5e-8 s,T1|T1_dt5e-08|dt=5e-08|arm=a,B0,v1.0,abort,no,at1-dt50-b0:abort,0/1,outcomes.json completion.nov8.cases[4].B0
+1,growth run,5e-8 s,T1|T1_dt5e-08|dt=5e-08|arm=a,B1,patched v1.0,abort,no,at1-dt50-b1:abort,0/1,outcomes.json completion.nov8.cases[4].B1
+1,growth run,5e-8 s,T1|T1_dt5e-08|dt=5e-08|arm=a,B7,v2.1.0,clean-at-cap,yes,at1-dt50-b7:clean-at-cap,1/1,outcomes.json completion.nov8.cases[4].B7
+2,growth run,2.5e-8 s,T1|T1_dt2.5e-08|dt=2.5e-08|arm=a,B0,v1.0,abort,no,at1-dt25-b0:abort,0/1,outcomes.json completion.nov8.cases[2].B0
+2,growth run,2.5e-8 s,T1|T1_dt2.5e-08|dt=2.5e-08|arm=a,B1,patched v1.0,abort,no,at1-dt25-b1:clean-at-cap;at1-dt25-b1-full:abort;at1-dt25-b1-full-r2:abort;at1-dt25-b1-full-r3:abort,1/4,outcomes.json completion.nov8.cases[2].B1
+2,growth run,2.5e-8 s,T1|T1_dt2.5e-08|dt=2.5e-08|arm=a,B7,v2.1.0,clean-at-cap,yes,at1-dt25-b7:clean-at-cap;at1-dt25-b7-full:clean-at-cap;at1-dt25-b7-full-r2:clean-at-cap;at1-dt25-b7-full-r3:clean-at-cap,4/4,outcomes.json completion.nov8.cases[2].B7
+3,growth run,1.25e-8 s,T1|T1_dt1.25e-08|dt=1.25e-08|arm=a,B0,v1.0,abort,no,at1-dt12-b0:abort,0/1,outcomes.json completion.nov8.cases[0].B0
+3,growth run,1.25e-8 s,T1|T1_dt1.25e-08|dt=1.25e-08|arm=a,B1,patched v1.0,clean-at-cap,yes,at1-dt12-b1:clean-at-cap,1/1,outcomes.json completion.nov8.cases[0].B1
+3,growth run,1.25e-8 s,T1|T1_dt1.25e-08|dt=1.25e-08|arm=a,B7,v2.1.0,clean-at-cap,yes,at1-dt12-b7:clean-at-cap,1/1,outcomes.json completion.nov8.cases[0].B7
+4,vesicle,ε 1,T2|T2_eps1.0|dt=1e-07|arm=a,B0,v1.0,abort,no,at2-eps1.0-b0:abort,0/1,outcomes.json completion.nov8.cases[6].B0
+4,vesicle,ε 1,T2|T2_eps1.0|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at2-eps1.0-b1:abort;at2-eps1.0-b1-r2:abort;at2-eps1.0-b1-r3:abort,0/3,outcomes.json completion.nov8.cases[6].B1
+4,vesicle,ε 1,T2|T2_eps1.0|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at2-eps1.0-b7:clean;at2-eps1.0-b7-r2:clean;at2-eps1.0-b7-r3:clean,3/3,outcomes.json completion.nov8.cases[6].B7
+5,vesicle,ε 1.5,T2|T2_eps1.5|dt=1e-07|arm=a,B0,v1.0,abort,no,at2-eps1.5-b0:abort,0/1,outcomes.json completion.nov8.cases[7].B0
+5,vesicle,ε 1.5,T2|T2_eps1.5|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at2-eps1.5-b1:clean;at2-eps1.5-b1-r2:clean;at2-eps1.5-b1-r3:clean,3/3,outcomes.json completion.nov8.cases[7].B1
+5,vesicle,ε 1.5,T2|T2_eps1.5|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at2-eps1.5-b7:clean;at2-eps1.5-b7-r2:clean;at2-eps1.5-b7-r3:clean,3/3,outcomes.json completion.nov8.cases[7].B7
+6,vesicle,ε 2,T2|T2_eps2.0|dt=1e-07|arm=a,B0,v1.0,clean,yes,at2-eps2.0-b0:clean,1/1,outcomes.json completion.nov8.cases[8].B0
+6,vesicle,ε 2,T2|T2_eps2.0|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at2-eps2.0-b1:clean;at2-eps2.0-b1-r2:clean;at2-eps2.0-b1-r3:clean,3/3,outcomes.json completion.nov8.cases[8].B1
+6,vesicle,ε 2,T2|T2_eps2.0|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at2-eps2.0-b7:clean;at2-eps2.0-b7-r2:clean;at2-eps2.0-b7-r3:clean,3/3,outcomes.json completion.nov8.cases[8].B7
+7,vesicle,ε 3,T2|T2_eps3.0|dt=1e-07|arm=a,B0,v1.0,abort,no,at2-eps3.0-b0:abort,0/1,outcomes.json completion.nov8.cases[10].B0
+7,vesicle,ε 3,T2|T2_eps3.0|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at2-eps3.0-b1:clean;at2-eps3.0-b1-r2:clean;at2-eps3.0-b1-r3:abort,2/3,outcomes.json completion.nov8.cases[10].B1
+7,vesicle,ε 3,T2|T2_eps3.0|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at2-eps3.0-b7:clean;at2-eps3.0-b7-r2:clean;at2-eps3.0-b7-r3:clean,3/3,outcomes.json completion.nov8.cases[10].B7
+8,vesicle,ε 4,T2|T2_eps4.0|dt=1e-07|arm=a,B0,v1.0,abort,no,at2-eps4.0-b0:abort,0/1,outcomes.json completion.nov8.cases[11].B0
+8,vesicle,ε 4,T2|T2_eps4.0|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at2-eps4.0-b1:abort;at2-eps4.0-b1-r2:abort;at2-eps4.0-b1-r3:abort,0/3,outcomes.json completion.nov8.cases[11].B1
+8,vesicle,ε 4,T2|T2_eps4.0|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at2-eps4.0-b7:clean;at2-eps4.0-b7-r2:clean;at2-eps4.0-b7-r3:clean,3/3,outcomes.json completion.nov8.cases[11].B7
+9,vesicle layers,monolayer,T3|T3_monolayer|dt=1e-07|arm=a,B0,v1.0,clean,yes,at3-mono-b0:clean,1/1,outcomes.json completion.nov8.cases[14].B0
+9,vesicle layers,monolayer,T3|T3_monolayer|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at3-mono-b1:clean,1/1,outcomes.json completion.nov8.cases[14].B1
+9,vesicle layers,monolayer,T3|T3_monolayer|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at3-mono-b7:clean,1/1,outcomes.json completion.nov8.cases[14].B7
+10,vesicle layers,multilayer,T3|T3_multilayer|dt=1e-07|arm=a,B0,v1.0,clean,yes,at3-multi-b0:clean,1/1,outcomes.json completion.nov8.cases[15].B0
+10,vesicle layers,multilayer,T3|T3_multilayer|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at3-multi-b1:clean,1/1,outcomes.json completion.nov8.cases[15].B1
+10,vesicle layers,multilayer,T3|T3_multilayer|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at3-multi-b7:clean,1/1,outcomes.json completion.nov8.cases[15].B7
+11,vesicle layers,long file,T3|T3_long|dt=1e-07|arm=a,B0,v1.0,clean-at-cap,yes,at3-long-b0:clean-at-cap,1/1,outcomes.json completion.nov8.cases[12].B0
+11,vesicle layers,long file,T3|T3_long|dt=1e-07|arm=a,B1,patched v1.0,clean-at-cap,yes,at3-long-b1:clean-at-cap,1/1,outcomes.json completion.nov8.cases[12].B1
+11,vesicle layers,long file,T3|T3_long|dt=1e-07|arm=a,B7,v2.1.0,clean-at-cap,yes,at3-long-b7:clean-at-cap,1/1,outcomes.json completion.nov8.cases[12].B7
+12,vesicle layers,"monolayer, long file",T3|T3_monolayer_long|dt=1e-07|arm=a,B0,v1.0,abort,no,at3-monolong-b0:abort,0/1,outcomes.json completion.nov8.cases[13].B0
+12,vesicle layers,"monolayer, long file",T3|T3_monolayer_long|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at3-monolong-b1:abort,0/1,outcomes.json completion.nov8.cases[13].B1
+12,vesicle layers,"monolayer, long file",T3|T3_monolayer_long|dt=1e-07|arm=a,B7,v2.1.0,tissue-lost,no,at3-monolong-b7:tissue-lost,0/1,outcomes.json completion.nov8.cases[13].B7
+13,tube,,T4|T4_tube|dt=1e-07|arm=a,B0,v1.0,clean,yes,at4-tube-b0:clean,1/1,outcomes.json completion.nov8.cases[17].B0
+13,tube,,T4|T4_tube|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at4-tube-b1:clean,1/1,outcomes.json completion.nov8.cases[17].B1
+13,tube,,T4|T4_tube|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at4-tube-b7:clean,1/1,outcomes.json completion.nov8.cases[17].B7
+14,analytic checks,one cell,T5|T5_sphere|dt=1e-07|arm=a,B0,v1.0,abort,no,at5-sphere-b0:abort,0/1,outcomes.json completion.nov8.cases[26].B0
+14,analytic checks,one cell,T5|T5_sphere|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at5-sphere-b1:abort,0/1,outcomes.json completion.nov8.cases[26].B1
+14,analytic checks,one cell,T5|T5_sphere|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at5-sphere-b7:clean,1/1,outcomes.json completion.nov8.cases[26].B7
+15,analytic checks,"one cell, Laplace pressure",T5|T5_laplace|dt=1e-07|arm=a,B0,v1.0,abort,no,at5-laplace-b0:abort,0/1,outcomes.json completion.nov8.cases[24].B0
+15,analytic checks,"one cell, Laplace pressure",T5|T5_laplace|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at5-laplace-b1:abort,0/1,outcomes.json completion.nov8.cases[24].B1
+15,analytic checks,"one cell, Laplace pressure",T5|T5_laplace|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at5-laplace-b7:clean,1/1,outcomes.json completion.nov8.cases[24].B7
+16,analytic checks,two cells apart,T5|T5_2sph_stable|dt=1e-07|arm=a,B0,v1.0,abort,no,at5-2stable-b0:abort,0/1,outcomes.json completion.nov8.cases[23].B0
+16,analytic checks,two cells apart,T5|T5_2sph_stable|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at5-2stable-b1:abort,0/1,outcomes.json completion.nov8.cases[23].B1
+16,analytic checks,two cells apart,T5|T5_2sph_stable|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at5-2stable-b7:clean,1/1,outcomes.json completion.nov8.cases[23].B7
+17,analytic checks,"two cells apart, variant",T5|T5_2sph_stable_l15|dt=1e-07|arm=a,B0,v1.0,clean,yes,at5-2stable-l15-b0:clean,1/1,outcomes.json completion.nov8.cases[22].B0
+17,analytic checks,"two cells apart, variant",T5|T5_2sph_stable_l15|dt=1e-07|arm=a,B1,patched v1.0,clean,yes,at5-2stable-l15-b1:clean,1/1,outcomes.json completion.nov8.cases[22].B1
+17,analytic checks,"two cells apart, variant",T5|T5_2sph_stable_l15|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at5-2stable-l15-b7:clean,1/1,outcomes.json completion.nov8.cases[22].B7
+18,analytic checks,two cells touching,T5|T5_2sph_contact|dt=1e-07|arm=a,B0,v1.0,abort,no,at5-2contact-b0:abort,0/1,outcomes.json completion.nov8.cases[20].B0
+18,analytic checks,two cells touching,T5|T5_2sph_contact|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at5-2contact-b1:abort,0/1,outcomes.json completion.nov8.cases[20].B1
+18,analytic checks,two cells touching,T5|T5_2sph_contact|dt=1e-07|arm=a,B7,v2.1.0,clean,yes,at5-2contact-b7:clean,1/1,outcomes.json completion.nov8.cases[20].B7
+19,analytic checks,"two cells touching, variant",T5|T5_2sph_contact_l15|dt=1e-07|arm=a,B0,v1.0,abort,no,at5-2contact-l15-b0:abort,0/1,outcomes.json completion.nov8.cases[19].B0
+19,analytic checks,"two cells touching, variant",T5|T5_2sph_contact_l15|dt=1e-07|arm=a,B1,patched v1.0,abort,no,at5-2contact-l15-b1-r2:abort,0/1,outcomes.json completion.nov8.cases[19].B1
+19,analytic checks,"two cells touching, variant",T5|T5_2sph_contact_l15|dt=1e-07|arm=a,B7,v2.1.0,tissue-lost,no,at5-2contact-l15-b7:tissue-lost,0/1,outcomes.json completion.nov8.cases[19].B7
+,total finished of 20,,,B0,v1.0,6,,,,outcomes.json completion.nov8.totals_common20.B0.completed
+,total finished of 20,,,B1,patched v1.0,8,,,,outcomes.json completion.nov8.totals_common20.B1.completed
+,total finished of 20,,,B7,v2.1.0,17,,,,outcomes.json completion.nov8.totals_common20.B7.completed
