@@ -1,0 +1,18 @@
+{%- comment -%}
+  Reading time in minutes, from prose only. Inline SVG figures are skipped, so the
+  labels, titles and descriptions inside them do not count as reading.
+  Usage: {% include prose-minutes.html content=page.content %}
+{%- endcomment -%}
+{%- assign _pm_open = '<' | append: 'svg' -%}
+{%- assign _pm_close = '</' | append: 'svg>' -%}
+{%- assign _pm_parts = include.content | split: _pm_open -%}
+{%- assign _pm_prose = '' -%}
+{%- for _pm_part in _pm_parts -%}
+  {%- if forloop.first -%}
+    {%- assign _pm_prose = _pm_prose | append: _pm_part -%}
+  {%- else -%}
+    {%- assign _pm_after = _pm_part | split: _pm_close -%}
+    {%- assign _pm_prose = _pm_prose | append: ' ' | append: _pm_after[1] -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- _pm_prose | strip_html | number_of_words | divided_by: site.words_per_minute | plus: 1 -}}
